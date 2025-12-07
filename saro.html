@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>Saravanan N</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+  <!-- Loading Animation -->
+  <div class="loader">
+    <div class="loader-circle"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky-header">
+    <nav class="nav-container">
+      <div class="logo animate__animated animate__fadeInLeft">
+        <span>Saravanan n</span>
+      </div>
+      <div class="nav-links">
+        <a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+        <a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a>
+        <a href="#skills" class="nav-link"><i class="fas fa-code"></i> Skills</a>
+        <a href="#projects" class="nav-link"><i class="fas fa-project-diagram"></i> Projects</a>
+        <a href="#certificates" class="nav-link"><i class="fas fa-certificate"></i> Certificates</a>
+        <a href="#contact-me" class="nav-link"><i class="fas fa-envelope"></i> Contact</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-content">
+      <!-- Animated Background Elements -->
+      <div class="bg-shape shape-1"></div>
+      <div class="bg-shape shape-2"></div>
+      <div class="bg-shape shape-3"></div>
+      <div class="bg-shape shape-4"></div>
+      
+      <div class="hero-text animate__animated animate__fadeInUp">
+        <h1 class="hero-title">
+          <span class="gradient-text">Hello, I'm</span>
+          <span class="name-highlight">Saravanan N</span>
+        </h1>
+        <p class="hero-subtitle">
+          I craft <span class="typing-text" id="typing"></span>
+        </p>
+        <p class="hero-description">
+          B.Tech IT student specializing in Front-End Development & Full Stack with Java. Passionate about creating efficient, user-friendly solutions. Currently in final year (2022-2026).
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">
+            <i class="fas fa-eye"></i> View Projects
+          </a>
+          <a href="img/nSaravanan cv.pdf" class="btn-secondary" download>
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="code-animation">
+          <pre class="code-snippet">
+<span class="code-comment">// Developer Profile</span>
+<span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">"Saravanan N"</span>,
+  education: <span class="code-string">"B.Tech IT"</span>,
+  skills: [<span class="code-string">"Frontend"</span>, <span class="code-string">"Java"</span>, <span class="code-string">"Spring"</span>],
+  focus: <span class="code-string">"Full Stack Development"</span>
+};</pre>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <i class="fas fa-chevron-down bounce"></i>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="section-header">
+      <h2 class="section-title">About <span class="highlight">Me</span></h2>
+      <p class="section-subtitle">Get to know me better</p>
+    </div>
+    
+    <div class="about-content">
+      <div class="about-image animate-on-scroll">
+        <div class="image-container">
+          <img src="C:\Users\Asus\OneDrive\Documents\saro portfolio 1 fs\img\IMG-20251021-WA0012.jpg" alt="Saravanan N" class="profile-img">
+          <div class="image-frame"></div>
+        </div>
+        <div class="education-badge">
+          <span>B.Tech IT</span>
+          <span>CGPA: 7.9</span>
+        </div>
+      </div>
+      
+      <div class="about-text">
+        <h3 class="about-title">Full Stack Developer & IT Student</h3>
+        <p class="about-description">
+          Final year B.Tech IT student at C. Abdul Hakeem College of Engineering and Technology, passionate about Full Stack Development with Java. Strong problem-solving skills with focus on creating efficient, user-friendly solutions.
+        </p>
+        
+        <div class="experience-card">
+          <div class="exp-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <div class="exp-details">
+            <h4>Ethical Hacking Intern</h4>
+            <p class="exp-company">Eagle Hi-tech Softclou Pvt Ltd | July 2025 - Aug 2025</p>
+            <div class="exp-skills">
+              <span>Cybersecurity</span>
+              <span>Kali Linux</span>
+              <span>Penetration Testing</span>
+            </div>
+            <a href="C:\Users\Asus\OneDrive\Documents\saro portfolio 1 fs\img\hi tech .jpg" class="certificate-link" target="_blank">
+              <i class="fas fa-certificate"></i> View Certificate
+            </a>
+          </div>
+        </div>
+        
+        <div class="education-info">
+          <div class="edu-item">
+            <h4><i class="fas fa-graduation-cap"></i> B.Tech - Information Technology</h4>
+            <p>C. Abdul Hakeem College of Engineering and Technology</p>
+            <p class="edu-duration">2022 – 2026 | CGPA: 7.9</p>
+          </div>
+          <div class="edu-item">
+            <h4><i class="fas fa-school"></i> Higher Secondary Certificate</h4>
+            <p>Thiru G V C Higher Secondary School</p>
+            <p class="edu-duration">2020 – 2021 | Percentage: 65%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <div class="section-header">
+      <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+      <p class="section-subtitle">Technical Expertise</p>
+    </div>
+    
+    <div class="skills-container">
+      <div class="skill-category animate-on-scroll">
+        <h3 class="category-title">
+          <i class="fas fa-laptop-code"></i> Web Development
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-item" data-level="95">
+            <div class="skill-name">HTML5 & CSS3</div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 95%"></div>
+            </div>
+          </div>
+          <div class="skill-item" data-level="65">
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 65%"></div>
+            </div>
+          </div>
+          <div class="skill-item" data-level="70">
+            <div class="skill-name">React.js</div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 70%"></div>
+            </div>
+          </div>
+          <div class="skill-item" data-level="95">
+            <div class="skill-name">UI/UX Design</div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 95%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="skill-category animate-on-scroll">
+        <h3 class="category-title">
+          <i class="fas fa-code"></i> Programming & Backend
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-item" data-level="80">
+            <div class="skill-name">Java</div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 80%"></div>
+            </div>
+          </div>
+          <div class="skill-item" data-level="60">
+            <div class="skill-name">Spring Framework</div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 60%"></div>
+            </div>
+          </div>
+          <div class="skill-item" data-level="70">
+            <div class="skill-name">Python</div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 70%"></div>
+            </div>
+          </div>
+          <div class="skill-item" data-level="65">
+            <div class="skill-name">Git & GitHub</div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 65%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="section-header">
+      <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+      <p class="section-subtitle">Some of my recent work</p>
+    </div>
+    
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <div class="project-card animate-on-scroll">
+        <div class="project-image">
+          <img src="C:\Users\Asus\OneDrive\Documents\saro portfolio 1 fs\img\login demo.png" alt="Login Page">
+          <div class="project-overlay">
+            <a href="https://simpleloginpage.lovable.app" target="_blank" class="project-link">
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Modern Login & Signup UI</h3>
+          <p class="project-description">
+            A sleek, responsive authentication interface with smooth animations and form validation.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://simpleloginpage.lovable.app" target="_blank" class="project-btn">
+              <i class="fas fa-eye"></i> Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Project 2 -->
+      <div class="project-card animate-on-scroll">
+        <div class="project-image">
+          <img src="C:\Users\Asus\OneDrive\Documents\saro portfolio 1 fs\img\file_2025-12-07_15.03.39.png" alt="Landing Page">
+          <div class="project-overlay">
+            <a href="https://simplelandingpage.lovable.app" target="_blank" class="project-link">
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Product Landing Page</h3>
+          <p class="project-description">
+            A modern, conversion-focused landing page with interactive elements and clean design.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://simplelandingpage.lovable.app" target="_blank" class="project-btn">
+              <i class="fas fa-eye"></i> Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Project 3 -->
+      <div class="project-card animate-on-scroll">
+        <div class="project-image">
+          <img src="C:\Users\Asus\OneDrive\Documents\saro portfolio 1 fs\img\website.png" alt="E-Commerce Website">
+          <div class="project-overlay">
+            <div class="project-status">
+              <span>College Project</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">E-Commerce Website</h3>
+          <p class="project-description">
+            Full-featured e-commerce platform with product search, user login, and checkout system.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">PHP</span>
+          </div>
+          <div class="project-links">
+            <button class="project-btn view-details">
+              <i class="fas fa-info-circle"></i> Project Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates" class="certificates-section">
+    <div class="section-header">
+      <h2 class="section-title">My <span class="highlight">Certificates</span></h2>
+      <p class="section-subtitle">Professional Certifications & Achievements</p>
+    </div>
+    
+    <div class="certificates-container">
+      <div class="certificate-card animate-on-scroll">
+        <div class="certificate-icon">
+          <i class="fas fa-award"></i>
+        </div>
+        <div class="certificate-content">
+          <h3>Full Stack with Java</h3>
+          <p class="certificate-issuer">Tamilnadu Skill Development Corporation</p>
+          <p class="certificate-date">Issued: Nov 2025</p>
+          <p class="certificate-desc">Successfully completed Full Stack with Java course sponsored by Naan Mudhalvan Program</p>
+          <a href="C:\Users\Asus\OneDrive\Documents\saro portfolio 1 fs\img\NM_Certificate (1).pdf" class="certificate-btn" target="_blank">
+            <i class="fas fa-eye"></i> View Certificate
+          </a>
+        </div>
+      </div>
+      
+      <div class="certificate-card animate-on-scroll">
+        <div class="certificate-icon">
+          <i class="fas fa-certificate"></i>
+        </div>
+        <div class="certificate-content">
+          <h3>Spring REST</h3>
+          <p class="certificate-issuer">Infosys Springboard</p>
+          <p class="certificate-date">Issued: Nov 2025</p>
+          <p class="certificate-desc">Completed Spring REST course demonstrating proficiency in REST API development</p>
+          <a href="C:\Users\Asus\OneDrive\Documents\saro portfolio 1 fs\img\1-7328522d-74cd-4608-aade-67051a5269b8.pdf" class="certificate-btn" target="_blank">
+            <i class="fas fa-eye"></i> View Certificate
+          </a>
+        </div>
+      </div>
+      
+      <div class="certificate-card animate-on-scroll">
+        <div class="certificate-icon">
+          <i class="fas fa-certificate"></i>
+        </div>
+        <div class="certificate-content">
+          <h3>Spring Data JPA with Boot</h3>
+          <p class="certificate-issuer">Infosys Springboard</p>
+          <p class="certificate-date">Issued: Nov 2025</p>
+          <p class="certificate-desc">Completed Spring Data JPA with Boot course for database operations with Spring Boot</p>
+          <a href="C:\Users\Asus\OneDrive\Documents\saro portfolio 1 fs\img\1-2abfb917-a2bf-42a7-9634-88b0e3a7298f.pdf" class="certificate-btn" target="_blank">
+            <i class="fas fa-eye"></i> View Certificate
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+
+  <section id="contact-me" class="contact-section">
+    <div class="section-header">
+      <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+      <p class="section-subtitle">Let's connect and discuss opportunities</p>
+    </div>
+    <div class="contact-content">
+      <div class="contact-info animate-on-scroll">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="contact-details">
+            <h3>Email</h3>
+            <p>nsaravanan.btech@gmail.com</p>
+            <a href="mailto:nsaravanan.btech@gmail.com" class="contact-link">Send Email</a>
+          </div>
+        </div>
+        
+        
+        <div class="contact-card">
+  <div class="contact-icon">
+    <i class="fas fa-phone"></i>
+  </div>
+  <div class="contact-details">
+    <h3>Phone</h3>
+    <p>+91 9361244081</p>
+    <a href="tel:+919361244081" class="contact-link">Call Now</a>
+  </div>
+</div>
+        
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fab fa-linkedin"></i>
+          </div>
+          <div class="contact-details">
+            <h3>LinkedIn</h3>
+            <p>linkedin.com/in/nsaravananbtech</p>
+            <a href="https://www.linkedin.com/in/nsaravananbtech" target="_blank" class="contact-link">View Profile</a>
+          </div>
+        </div>
+        
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <div class="contact-details">
+            <h3>Resume</h3>
+            <p>Available for Download</p>
+            <a href="C:\Users\Asus\OneDrive\Documents\saro portfolio 1 fs\img\nSaravanan cv.pdf" class="contact-link" download>Download PDF</a>
+          </div>
+        </div>
+      </div>
+    
+      
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span>Saravanan N</span>
+      </div>
+      <p class="footer-tagline">Full Stack Developer | B.Tech IT Student (2022-2026)</p>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/nsaravananbtech" target="_blank" class="social-link">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:nsaravanan.btech@gmail.com" class="social-link">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="tel:+919361244081" class="social-link">
+          <i class="fas fa-phone"></i>
+        </a>
+      </div>
+      <p class="copyright">© 2025 Saravanan N. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
